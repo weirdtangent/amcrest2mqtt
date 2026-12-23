@@ -11,7 +11,7 @@ requires-python = ">=3.12"
 dependencies = [
     "deepmerge==4.0.1",
     "paho-mqtt>=2.2.0",
-    "pyyaml>=6.0.4",
+    "pyyaml>=6.0.5",
     "requests>=2.34.2",
     "amcrest>=1.9.9",
     "json-logging-graystorm",
@@ -24,7 +24,7 @@ amcrest2mqtt = "amcrest2mqtt.app:main"
 [project.optional-dependencies]
 dev = [
     # linting/formatting
-    "ruff>=0.17.6",
+    "ruff>=0.17.8",
 
     # testing/coverage
     "pytest>=9.2.0",
@@ -127,12 +127,12 @@ mqtt-helper-graystorm = { git = "https://github.com/weirdtangent/mqtt-helper.git
 
 [dependency-groups]
 dev = [
-    "mypy>=2.4.1",
+    "mypy>=2.5.0",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
-    "ruff>=0.17.6",
-    "types-pyyaml>=6.0.12.20261122",
+    "ruff>=0.17.8",
+    "types-pyyaml>=6.0.12.20261220",
     "pip-audit>=2.10.1",
 ]
 
